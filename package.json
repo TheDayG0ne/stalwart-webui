@@ -1,11 +1,11 @@
 {
-  "name": "stalwart-webui",
+  "name": "tdg-mail",
   "private": true,
   "version": "2.2.0",
   "stalwart": {
     "minServerVersion": "1.2.4"
   },
-  "description": "Stalwart WebUI",
+  "description": "TDG.mail (Stalwart powered) administration interface",
   "type": "module",
   "scripts": {
     "dev": "vite",

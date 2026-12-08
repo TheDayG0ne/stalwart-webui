@@ -96,6 +96,9 @@ export default function LoginPage() {
             )}
           </Button>
         </form>
+        <p className="mt-7 text-center font-mono text-[10px] tracking-[0.08em] text-muted-foreground">
+          TDG.mail (Stalwart powered)
+        </p>
       </div>
     </div>
   );

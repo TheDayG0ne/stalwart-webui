@@ -402,11 +402,11 @@
   },
   "logo": {
     "alt": "Логотип",
-    "stalwartAlt": "Логотип Stalwart"
+    "stalwartAlt": "Логотип TDG.mail"
   },
   "logout": "Выход",
   "version": {
-    "label": "Stalwart WebUI v{{version}}"
+    "label": "TDG.mail (Stalwart powered) v{{version}}"
   },
   "oauth": {
     "backToLogin": "Назад ко входу",
@@ -794,7 +794,7 @@
   },
   "brand": {
     "preview": "Предпросмотр",
-    "poweredBy": "Работает на Stalwart",
+    "poweredBy": "TDG.mail (Stalwart powered)",
     "previewSignIn": "Вход в {{name}}",
     "previewCredentials": "Введите учётные данные, чтобы продолжить",
     "previewSignInButton": "Войти",

@@ -402,11 +402,11 @@
   },
   "logo": {
     "alt": "Logo",
-    "stalwartAlt": "Stalwart Logo"
+    "stalwartAlt": "TDG.mail Logo"
   },
   "logout": "Logout",
   "version": {
-    "label": "Stalwart WebUI v{{version}}"
+    "label": "TDG.mail (Stalwart powered) v{{version}}"
   },
   "oauth": {
     "backToLogin": "Back to login",
@@ -794,7 +794,7 @@
   },
   "brand": {
     "preview": "Preview",
-    "poweredBy": "Powered by Stalwart",
+    "poweredBy": "TDG.mail (Stalwart powered)",
     "previewSignIn": "Sign in to {{name}}",
     "previewCredentials": "Enter your credentials to continue",
     "previewSignInButton": "Sign in",

@@ -8,7 +8,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useBrand } from '@/data/branding';
 
-// Fork brand: a cosmic orbital glyph plus a "TDG Mail" wordmark, matching the
+// Fork brand: a cosmic orbital glyph plus a "TDG.mail" wordmark, matching the
 // neon-purple identity of thed07g0ne. Falls back to a plain accent wordmark
 // when branding provides a display name but no raster logo.
 export function DefaultLogo() {
@@ -17,7 +17,7 @@ export function DefaultLogo() {
     <svg
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 260 40"
-      aria-label={t('logo.stalwartAlt', 'TDG Mail')}
+      aria-label={t('logo.stalwartAlt', 'TDG.mail')}
       className="h-7 w-auto max-w-[320px]"
     >
       <defs>
@@ -52,7 +52,7 @@ export function DefaultLogo() {
         fontWeight="800"
         letterSpacing="-0.4"
       >
-        TDG Mail
+        TDG.mail
       </text>
     </svg>
   );
