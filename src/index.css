@@ -4,160 +4,169 @@
  * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-SEL
  */
 
+@import '@fontsource-variable/manrope';
 @import '@fontsource-variable/inter';
 @import '@fontsource-variable/plus-jakarta-sans';
 @import '@fontsource-variable/jetbrains-mono';
+@import '@fontsource/space-mono/400.css';
+@import '@fontsource/space-mono/700.css';
 @import 'tailwindcss';
 @import 'tw-animate-css';
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/*
+ * Cosmic theme — restyled to match thed07g0ne site:
+ * deep near-black backgrounds, neon purple accents, soft glows.
+ * Both the light and dark schemes are dark-cosmic variants so the
+ * interface always carries the site's identity.
+ */
 :root {
-  --background: #f5f2ec;
-  --foreground: #1c1a17;
+  --background: #08060e;
+  --foreground: #f7f4ff;
 
-  --card: #fffdf9;
-  --card-foreground: #1c1a17;
+  --card: #140d1e;
+  --card-foreground: #f7f4ff;
 
-  --popover: #fffdf9;
-  --popover-foreground: #1c1a17;
+  --popover: #150e20;
+  --popover-foreground: #f7f4ff;
 
-  --field: #fffdf9;
+  --field: #0c0813;
 
-  --primary: #db2d54;
-  --primary-hover: #c12148;
-  --primary-foreground: #ffffff;
-  --brand-text: #bf1f45;
+  --primary: #c99bff;
+  --primary-hover: #d9b6ff;
+  --primary-foreground: #180c24;
+  --brand-text: #d3afff;
 
-  --secondary: #efe9df;
-  --secondary-foreground: #1c1a17;
+  --secondary: #1c1328;
+  --secondary-foreground: #f7f4ff;
 
-  --muted: #efe9df;
-  --muted-strong: #e7e0d4;
-  --muted-foreground: #5a534b;
-  --dim: #6b645b;
+  --muted: #1c1328;
+  --muted-strong: #241936;
+  --muted-foreground: #b6aac6;
+  --dim: #8f82a3;
 
-  --accent: #efe9df;
-  --accent-foreground: #1c1a17;
+  --accent: #211636;
+  --accent-foreground: #f7f4ff;
 
-  --highlight: #fbe7ea;
-  --highlight-strong: #f7d5db;
-  --highlight-foreground: #bf1f45;
+  --highlight: #2a1942;
+  --highlight-strong: #3a2058;
+  --highlight-foreground: #d9b6ff;
 
-  --clay: #ecdcc8;
-  --clay-foreground: #1c1a17;
-  --clay-muted: #6e5d4b;
+  --clay: #241a33;
+  --clay-foreground: #f7f4ff;
+  --clay-muted: #b6a6c8;
 
-  --ink: #1c1a17;
-  --ink-2: #2a2723;
-  --ink-foreground: #f3eee7;
-  --ink-muted: #b9b0a5;
-  --ink-edge: rgb(255 255 255 / 0);
-  --ink-accent: #ff8199;
-  --ink-danger: #ff9d78;
-  --ink-success: #6fcf97;
-  --overlay: rgb(28 26 23 / 0.45);
+  --ink: #050408;
+  --ink-2: #0e0a16;
+  --ink-foreground: #f7f4ff;
+  --ink-muted: #a99db6;
+  --ink-edge: rgb(255 255 255 / 0.06);
+  --ink-accent: #d9b6ff;
+  --ink-danger: #ff8fb0;
+  --ink-success: #7ee0a8;
+  --overlay: rgb(5 4 8 / 0.72);
 
-  --destructive: #c2410c;
-  --destructive-hover: #a8380a;
-  --destructive-soft: #fde8dc;
+  --destructive: #ff5e86;
+  --destructive-hover: #ff7d9d;
+  --destructive-soft: #3a1524;
   --destructive-foreground: #ffffff;
 
-  --success: #2f7d4f;
-  --success-soft: #e1f0e4;
-  --warning: #a16207;
-  --warning-soft: #fbefd2;
-  --info: #2563a8;
-  --info-soft: #e1ebf6;
+  --success: #6fe3a4;
+  --success-soft: #11291c;
+  --warning: #f2c46d;
+  --warning-soft: #33270f;
+  --info: #9db9ff;
+  --info-soft: #171f38;
 
-  --border: rgb(28 26 23 / 0.09);
-  --input: rgb(28 26 23 / 0.16);
-  --ring: #bf1f45;
+  --border: rgb(255 255 255 / 0.09);
+  --input: rgb(255 255 255 / 0.15);
+  --ring: #c99bff;
 
   --radius: 0.75rem;
 
-  --shadow-c: rgb(62 44 26 / 0.2);
-  --shadow-c2: rgb(62 44 26 / 0.05);
-  --hi: rgb(255 255 255 / 0);
+  --shadow-c: rgb(163 75 255 / 0.18);
+  --shadow-c2: rgb(0 0 0 / 0.4);
+  --hi: rgb(255 255 255 / 0.05);
 
-  --chart-1: #2a9d8f;
-  --chart-2: #db2d54;
-  --chart-3: #d9822b;
-  --chart-4: #4a3f8f;
-  --chart-5: #8b7e6e;
+  --chart-1: #b987ff;
+  --chart-2: #d3afff;
+  --chart-3: #7c62b8;
+  --chart-4: #6fe3a4;
+  --chart-5: #9db9ff;
 }
 
 .dark {
-  --background: #121213;
-  --foreground: #f2f2f3;
+  --background: #050408;
+  --foreground: #f7f4ff;
 
-  --card: #1f1f22;
-  --card-foreground: #f2f2f3;
+  --card: #171021;
+  --card-foreground: #f7f4ff;
 
-  --popover: #232326;
-  --popover-foreground: #f2f2f3;
+  --popover: #1a1226;
+  --popover-foreground: #f7f4ff;
 
-  --field: #18181a;
+  --field: #0a0610;
 
-  --primary: #db2d54;
-  --primary-hover: #e8476b;
-  --primary-foreground: #ffffff;
-  --brand-text: #ff8199;
+  --primary: #c99bff;
+  --primary-hover: #dcb8ff;
+  --primary-foreground: #180c24;
+  --brand-text: #d9b6ff;
 
-  --secondary: #2a2a2e;
-  --secondary-foreground: #f2f2f3;
+  --secondary: #211736;
+  --secondary-foreground: #f7f4ff;
 
-  --muted: #2a2a2e;
-  --muted-strong: #323237;
-  --muted-foreground: #b5b5ba;
-  --dim: #9e9ea4;
+  --muted: #211736;
+  --muted-strong: #2b1d45;
+  --muted-foreground: #bfb2cd;
+  --dim: #958aa6;
 
-  --accent: #2a2a2e;
-  --accent-foreground: #f2f2f3;
+  --accent: #251942;
+  --accent-foreground: #f7f4ff;
 
-  --highlight: #2f1a21;
-  --highlight-strong: #45212d;
-  --highlight-foreground: #ff8199;
+  --highlight: #321b52;
+  --highlight-strong: #452468;
+  --highlight-foreground: #e6ccff;
 
-  --clay: #33291f;
-  --clay-foreground: #f2f2f3;
-  --clay-muted: #c4b5a5;
+  --clay: #271b39;
+  --clay-foreground: #f7f4ff;
+  --clay-muted: #c2b2d4;
 
-  --ink: #0b0b0c;
-  --ink-2: #1b1b1e;
-  --ink-foreground: #f2f2f3;
-  --ink-muted: #ababb1;
+  --ink: #030207;
+  --ink-2: #0c0813;
+  --ink-foreground: #f7f4ff;
+  --ink-muted: #b0a2bf;
   --ink-edge: rgb(255 255 255 / 0.07);
-  --ink-accent: #ff8199;
-  --ink-danger: #ff9d78;
-  --ink-success: #6fcf97;
-  --overlay: rgb(0 0 0 / 0.7);
+  --ink-accent: #dcb8ff;
+  --ink-danger: #ff8fb0;
+  --ink-success: #7ee0a8;
+  --overlay: rgb(2 1 5 / 0.8);
 
-  --destructive: #e0602f;
-  --destructive-hover: #ea7246;
-  --destructive-soft: #3a2119;
+  --destructive: #ff5e86;
+  --destructive-hover: #ff7d9d;
+  --destructive-soft: #3f1626;
   --destructive-foreground: #ffffff;
 
-  --success: #6fcf97;
-  --success-soft: #1b2e23;
+  --success: #6fe3a4;
+  --success-soft: #0f2a1b;
   --warning: #f2c46d;
-  --warning-soft: #332a17;
-  --info: #7fb3ec;
-  --info-soft: #1a2633;
+  --warning-soft: #35270d;
+  --info: #9db9ff;
+  --info-soft: #141d33;
 
-  --border: rgb(255 255 255 / 0.08);
-  --input: rgb(255 255 255 / 0.14);
-  --ring: #ff8199;
+  --border: rgb(255 255 255 / 0.1);
+  --input: rgb(255 255 255 / 0.16);
+  --ring: #c99bff;
 
-  --shadow-c: rgb(0 0 0 / 0.72);
-  --shadow-c2: rgb(0 0 0 / 0.3);
-  --hi: rgb(255 255 255 / 0.045);
+  --shadow-c: rgb(163 75 255 / 0.22);
+  --shadow-c2: rgb(0 0 0 / 0.5);
+  --hi: rgb(255 255 255 / 0.06);
 
-  --chart-1: #4cc3b3;
-  --chart-2: #ff5c7f;
-  --chart-3: #f0a35a;
-  --chart-4: #a99bf0;
-  --chart-5: #9e9ea4;
+  --chart-1: #c99bff;
+  --chart-2: #d3afff;
+  --chart-3: #8a6cd0;
+  --chart-4: #6fe3a4;
+  --chart-5: #9db9ff;
 }
 
 @theme inline {
@@ -240,15 +249,17 @@
   --shadow-primary: 0 8px 20px -12px color-mix(in srgb, var(--primary) 80%, transparent);
 
   --font-mono:
-    'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+    'Space Mono', 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo,
+    Consolas, monospace;
 
   --ease-bento: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 @theme {
   --font-sans:
-    'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+    'Manrope Variable', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  --font-display: 'Manrope Variable', 'Manrope', ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
@@ -257,7 +268,7 @@
   }
 
   html {
-    color-scheme: light;
+    color-scheme: dark;
   }
 
   html.dark {
@@ -266,6 +277,10 @@
 
   body {
     @apply bg-background font-sans text-foreground antialiased;
+    background-image:
+      radial-gradient(ellipse at 74% 9%, #30124a 0, transparent 42%),
+      radial-gradient(ellipse at 5% 45%, #160a24 0, transparent 40%);
+    background-attachment: fixed;
   }
 
   h1,
@@ -276,11 +291,13 @@
 
   ::selection {
     background: var(--highlight-strong);
+    color: #f7f4ff;
   }
 }
 
 @utility tile {
   background-color: var(--card);
+  background-image: linear-gradient(135deg, color-mix(in srgb, var(--card) 88%, #b478ff 12%), var(--card) 72%);
   color: var(--card-foreground);
   border-radius: var(--radius-2xl);
   box-shadow: var(--shadow-tile);
