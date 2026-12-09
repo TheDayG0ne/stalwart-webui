@@ -394,11 +394,12 @@
     "sortDescending": "Сортировать по убыванию"
   },
   "login": {
-    "continue": "Продолжить",
-    "error": "Произошла непредвиденная ошибка",
-    "prompt": "Введите имя учётной записи, чтобы продолжить",
-    "title": "Вход",
-    "usernamePlaceholder": "user@example.com"
+    "continue": "Войти через TDG.id",
+    "error": "Не удалось начать вход",
+    "prompt": "Укажите адрес TDG.id",
+    "title": "Вход в TDG.mail",
+    "usernameLabel": "Адрес TDG.id",
+    "usernamePlaceholder": "name@thedayg0ne.ru"
   },
   "logo": {
     "alt": "Логотип",

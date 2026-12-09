@@ -7,7 +7,7 @@
 import { type FormEvent, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Loader2 } from 'lucide-react';
+import { Loader2 } from 'lucide-react';
 
 import Logo from '@/components/common/Logo';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
@@ -57,11 +57,14 @@ export default function LoginPage() {
 
         <form onSubmit={handleSubmit} className="mt-8 space-y-5">
           <div className="space-y-1.5 text-center">
-            <h1 className="page-title">{t('login.title', 'Sign in')}</h1>
-            <p className="text-sm text-muted-foreground">{t('login.prompt', 'Enter your account name to continue')}</p>
+             <h1 className="page-title">{t('login.title', 'Вход в TDG.mail')}</h1>
+             <p className="text-sm text-muted-foreground">{t('login.prompt', 'Укажите адрес TDG.id')}</p>
           </div>
 
-          <Input
+           <label htmlFor="username" className="sr-only">
+             {t('login.usernameLabel', 'Адрес TDG.id')}
+           </label>
+           <Input
             id="username"
             type="text"
             autoComplete="username"
@@ -70,7 +73,7 @@ export default function LoginPage() {
             value={username}
             onChange={(e) => setUsername(e.target.value)}
             disabled={loading}
-            aria-label={t('login.prompt', 'Enter your account name to continue')}
+             aria-label={t('login.usernameLabel', 'Адрес TDG.id')}
             className="h-11 rounded-full px-5"
           />
 
@@ -90,14 +93,13 @@ export default function LoginPage() {
               <Loader2 className="animate-spin" />
             ) : (
               <>
-                {t('login.continue', 'Continue')}
-                <ArrowRight />
+                 {t('login.continue', 'Войти через TDG.id')}
               </>
             )}
           </Button>
         </form>
         <p className="mt-7 text-center font-mono text-[10px] tracking-[0.08em] text-muted-foreground">
-          TDG.mail (Stalwart powered)
+           TDG.mail
         </p>
       </div>
     </div>
